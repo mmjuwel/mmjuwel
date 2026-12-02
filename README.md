@@ -8,7 +8,7 @@ Manual | Automation | Web | Mobile| API | Database
 📍 Uttara, Dhaka - 1230, Bangladesh  
 📧 [mmjuwel@gmail.com](mailto:mmjuwel@gmail.com) 
 📞 +880 1823 460523  
-🔗 LinkedIn: [www.linkedin.com/in/mmjbd](http://www.linkedin.com/in/mmjbd)
+🔗 LinkedIn: [www.linkedin.com/in/mmjbd](http://www.linkedin.com/in/mmjuwel)
 
 ----------
 
